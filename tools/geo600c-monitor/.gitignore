@@ -1,0 +1,7 @@
+.env
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.png
+__pycache__/

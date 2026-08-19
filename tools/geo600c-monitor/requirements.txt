@@ -1,0 +1,6 @@
+# Gateway transport (reverse-engineered Bosch/IVT protocol — no official API exists)
+bosch-thermostat-client>=0.24
+aiohttp>=3.9
+
+# Charts
+matplotlib>=3.8
